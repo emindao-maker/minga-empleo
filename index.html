@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://aenbhxfelijfruuzgtkb.supabase.co; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Minga Empleo · Trabajo y hoja de vida desde tu celular</title>
+<meta name="description" content="Haz tu hoja de vida respondiendo preguntas cortas, busca trabajo y cursos en todo el Ecuador y envíala por WhatsApp. Gratis.">
+<meta name="theme-color" content="#16337a">
+<meta property="og:title" content="Minga Empleo">
+<meta property="og:description" content="Haz tu hoja de vida y busca trabajo en Ecuador desde tu celular. Gratis.">
+<meta property="og:image" content="https://emindao-maker.github.io/minga-empleo/img/icono-512.png">
+<meta property="og:locale" content="es_EC">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-192.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="saltar" href="#vista">Ir al contenido</a>
+<header class="barra">
+  <a class="marca-logo" href="#/"><img src="img/icono.svg" alt="" width="34" height="34">Minga Empleo</a>
+  <a class="campana" href="#/avisos" aria-label="Avisos"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#bell"/></svg><span id="globo" hidden></span></a>
+</header>
+<p id="sinred" hidden><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#wifi-off"/></svg>Sin internet. Ves lo último que se guardó en tu celular.</p>
+<main id="vista" tabindex="-1"><noscript>Para usar Minga Empleo, activa JavaScript en tu navegador.</noscript></main>
+<nav class="menu" aria-label="Principal">
+  <a href="#/empleos" data-p="empleos"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#briefcase"/></svg>Trabajos</a>
+  <a href="#/cv" data-p="cv"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#file-text"/></svg>Mi hoja</a>
+  <a href="#/publicar" data-p="publicar" class="publicar"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#plus"/></svg>Publicar</a>
+  <a href="#/cursos" data-p="cursos"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#school"/></svg>Cursos</a>
+  <a href="#/mas" data-p="mas"><svg class="ico" aria-hidden="true"><use href="img/iconos.svg#menu-2"/></svg>Más</a>
+</nav>
+<div id="mensaje" role="status" aria-live="polite"></div>
+</body>
+</html>
